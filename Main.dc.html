@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-57kglNfzVJOZ5kNEVAvoAQRvrcv+i/7CoSNERHz7Wzw='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Connexion · SaveYourFood</title>
+<script src="dc-mini.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E2D3}
+.paper{background-image:url(assets/662003542559ca2f9dd5e5e6079a3630.jpg);background-size:cover;background-position:center;background-blend-mode:overlay}
+a{color:#166B3A}a:hover{color:#1F2A24}
+button,input,textarea{font-family:inherit}
+.scroll::-webkit-scrollbar{display:none}
+.scroll>*{flex-shrink:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; font-family: Poppins, 'Segoe UI', system-ui, sans-serif; color: #1F2A24; background: #FFF8EC; display: flex; flex-direction: column">
+<section class="paper" style="flex: 1; position: relative; background-color: #1E8A4C; color: #FFF8EC; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 0 24px 56px; text-align: center">
+<div style="position: absolute; top: 22px; left: 22px; display: flex; align-items: center; gap: 8px"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#1E8A4C"/><path d="M24 9c4.5 2.4 6.6 6 6.3 10.6-3.7-.6-6.3-2.9-6.3-7.1 0 4.2-2.6 6.5-6.3 7.1C17.4 15 19.5 11.4 24 9z" fill="#FFF8EC"/><path d="M11 21h26l-3.2 15.2A3 3 0 0 1 30.9 39H17.1a3 3 0 0 1-2.9-2.8L11 21z" fill="#F6B21B"/><path d="M15.5 26h17M16.5 31h15" stroke="#1F2A24" stroke-width="2" stroke-linecap="round" opacity=".55"/><circle cx="34" cy="16" r="3.2" fill="#D7392B"/></svg><span style="font: 900 24px 'Londrina Solid', 'Arial Black', sans-serif; color: #FFF8EC">SaveYourFood</span></div>
+<img src="assets/662aa45d965bbe6b51b7381839af7182.webp" alt="" style="position: absolute; top: 66px; left: 14px; width: 62px; transform: rotate(-12deg)">
+<img src="assets/36a1ca993439509129c02312de3b7fbb.webp" alt="" style="position: absolute; bottom: 378px; right: -14px; width: 124px; transform: rotate(8deg)">
+<img src="assets/b19b6e2f7a9f354b29382fab01ab8b16.webp" alt="" style="position: absolute; bottom: 150px; left: -44px; width: 130px; transform: rotate(18deg)">
+<span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #F6B21B; color: #1F2A24; font-size: 12px; font-weight: 700; white-space: nowrap; letter-spacing: .06em; text-transform: uppercase; font-size: 11px; padding: 6px 14px">Abomey-Calavi · Cotonou</span>
+<div style="margin-top: 14px; font: 900 76px/0.86 'Londrina Solid', 'Arial Black', sans-serif; letter-spacing: .02em">SAVE<br>YOUR<br>FOOD</div>
+<p style="margin: 16px 0 0; font-size: 19px; font-weight: 700">Sauvez des repas,<br>payez moins cher</p>
+</section>
+<section style="flex: none; margin-top: -28px; position: relative; background: #FFF8EC; border-radius: 28px 28px 0 0; padding: 26px 24px 30px; display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">Connexion</h1>
+<label for="tel" style="font-size: 14px; font-weight: 600; color: #55625A">Votre numéro de téléphone</label>
+<div style="display: flex; gap: 10px">
+<span style="flex: none; height: 52px; padding: 0 14px; border-radius: 14px; background: #FFFFFF; border: 1.5px solid rgba(31,42,36,.15); display: flex; align-items: center; font-weight: 700">+229</span>
+<input id="tel" type="tel" inputmode="numeric" placeholder="01 90 00 00 00" style="flex: 1; min-width: 0; height: 52px; box-sizing: border-box; padding: 0 16px; border-radius: 14px; background: #FFFFFF; border: 1.5px solid rgba(31,42,36,.15); font-size: 17px; color: #1F2A24">
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<label style="display: flex; align-items: flex-start; gap: 10px; min-height: 44px; font-size: 13px; line-height: 1.45; cursor: pointer">
+<input type="checkbox" checked="{{consented}}" onChange="{{toggle}}" style="flex: none; width: 22px; height: 22px; margin: 0; accent-color: #166B3A">
+<span>J'ai 16 ans ou plus et j'accepte la <a href="Confidentialite.dc.html" style="font-weight: 700">politique de confidentialité</a>.</span>
+</label>
+<sc-if value="{{missing}}" hint-placeholder-val="{{false}}"><p role="alert" style="margin: 0 0 0 32px; font-size: 12.5px; color: #B02E22">Cochez la case pour continuer.</p></sc-if>
+</div>
+<div>
+<sc-if value="{{consented}}" hint-placeholder-val="{{false}}"><a href="Paniers.dc.html" style="height: 54px; border-radius: 999px; background: #166B3A; color: #FFFFFF; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center; text-decoration: none">Continuer</a></sc-if>
+<sc-if value="{{waiting}}" hint-placeholder-val="{{true}}"><button type="button" onClick="{{warn}}" style="width: 100%; height: 54px; border: 0; border-radius: 999px; background: #166B3A; color: #FFFFFF; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center">Continuer</button></sc-if>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.45; color: #55625A; text-align: center">Commerçant ? <a href="Commercant.dc.html" style="font-weight: 600">Connectez-vous avec le numéro de votre commerce.</a></p>
+</section>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":390,"height":844}}' data-presets="{}">
+window.DCComponent = (function () {
+class Component extends DCLogic {
+ constructor(props) { super(props); this.state = { ok: false, missing: false }; }
+ renderVals() {
+  const ok = this.state.ok;
+  return {
+   consented: ok,
+   waiting: !ok,
+   missing: this.state.missing && !ok,
+   toggle: () => this.setState({ ok: !this.state.ok, missing: false }),
+   warn: () => this.setState({ missing: true }),
+  };
+ }
+}
+return Component;
+})();
+</script>
+</body>
+</html>

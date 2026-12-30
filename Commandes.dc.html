@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5q7BQoTeZ0JZsT5FZJkgjVGwj86n1PlNr/G0qP4acOU='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Mes commandes · SaveYourFood</title>
+<script src="dc-mini.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E2D3}
+.paper{background-image:url(assets/662003542559ca2f9dd5e5e6079a3630.jpg);background-size:cover;background-position:center;background-blend-mode:overlay}
+a{color:#166B3A}a:hover{color:#1F2A24}
+button,input,textarea{font-family:inherit}
+.scroll::-webkit-scrollbar{display:none}
+.scroll>*{flex-shrink:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; font-family: Poppins, 'Segoe UI', system-ui, sans-serif; color: #1F2A24; background: #FFF8EC; display: flex; flex-direction: column">
+<header style="flex: none; padding: 22px 20px 6px"><h1 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">Mes commandes</h1></header>
+<div style="flex: none; margin: 8px 20px 4px; padding: 4px; border-radius: 999px; background: #FFFFFF; display: flex; gap: 4px" role="tablist" aria-label="Filtrer les commandes">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="2"><button type="button" role="tab" aria-selected="{{t.sel}}" onClick="{{t.pick}}" style="flex: 1; height: 44px; border: 0; border-radius: 999px; background: {{t.bg}}; color: {{t.fg}}; font-size: 14px; font-weight: 700">{{t.label}}</button></sc-for>
+</div>
+<div class="scroll" style="flex: 1; overflow-y: auto; padding: 12px 20px 20px; display: flex; flex-direction: column; gap: 12px">
+<sc-if value="{{current}}" hint-placeholder-val="{{true}}">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<a href="Retrait.dc.html" style="text-decoration: none; color: #1F2A24"><div style="background: #FFFFFF; border-radius: 18px; padding: 12px; display: flex; gap: 12px; box-shadow: 0 14px 34px -22px rgba(31,42,36,.3)">
+<img src="assets/89308095b37b7865aa62c631ddd5e7dd.jpg" alt="" style="flex: none; width: 68px; height: 68px; border-radius: 14px; object-fit: cover">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start"><div style="font-size: 15px; font-weight: 800; line-height: 1.25">Plat du soir</div><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #E6F3EB; color: #166B3A; font-size: 12px; font-weight: 700; white-space: nowrap">À récupérer</span></div>
+<div style="font-size: 13px; color: #55625A">Maquis Chez Tantie Rose</div><div style="font-size: 13px; font-weight: 600">Code 482 913 · 19h – 20h</div></div></div></a>
+<a href="Paiement.dc.html" style="text-decoration: none; color: #1F2A24"><div style="background: #FFFFFF; border-radius: 18px; padding: 12px; display: flex; gap: 12px; box-shadow: 0 14px 34px -22px rgba(31,42,36,.3)">
+<img src="assets/9522cc50e4a12d6fc3d9c3c9270a12b1.jpg" alt="" style="flex: none; width: 68px; height: 68px; border-radius: 14px; object-fit: cover">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start"><div style="font-size: 15px; font-weight: 800; line-height: 1.25">Panier viennoiseries</div><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #FDEFCB; color: #A95A0C; font-size: 12px; font-weight: 700; white-space: nowrap">À payer</span></div>
+<div style="font-size: 13px; color: #55625A">Boulangerie La Mie Dorée</div><div style="font-size: 13px; font-weight: 600">Payer maintenant · 1 500 F</div></div></div></a>
+</div>
+</sc-if>
+<sc-if value="{{history}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="background: #FFFFFF; border-radius: 18px; padding: 12px; display: flex; gap: 12px; box-shadow: 0 14px 34px -22px rgba(31,42,36,.3)">
+<img src="assets/5b0783a264a712c9f210fbc4304ba88d.jpg" alt="" style="flex: none; width: 68px; height: 68px; border-radius: 14px; object-fit: cover">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start"><div style="font-size: 15px; font-weight: 800; line-height: 1.25">Fruits et légumes</div><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #EEF0EE; color: #55625A; font-size: 12px; font-weight: 700; white-space: nowrap">Récupéré</span></div>
+<div style="font-size: 13px; color: #55625A">Supérette Zogbadjè</div><div style="font-size: 13px; font-weight: 600">Hier · 2 000 F</div>
+<sc-if value="{{canRate}}" hint-placeholder-val="{{true}}"><button type="button" onClick="{{openRating}}" style="align-self: flex-start; margin-top: 4px; height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: #166B3A; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; gap: 6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>Noter ce panier</button></sc-if>
+</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 12px; display: flex; gap: 12px; box-shadow: 0 14px 34px -22px rgba(31,42,36,.3)">
+<img src="assets/e7ee11541809d4c36aaaeed674367793.jpg" alt="" style="flex: none; width: 68px; height: 68px; border-radius: 14px; object-fit: cover">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start"><div style="font-size: 15px; font-weight: 800; line-height: 1.25">Ata et igname</div><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #FBEAD3; color: #A95A0C; font-size: 12px; font-weight: 700; white-space: nowrap">Remboursé</span></div>
+<div style="font-size: 13px; color: #55625A">Maquis Chez Tantie Rose</div><div style="font-size: 13px; font-weight: 600">Remboursement envoyé · 1 000 F</div></div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 12px; display: flex; gap: 12px; box-shadow: 0 14px 34px -22px rgba(31,42,36,.3)">
+<img src="assets/00a27bfcca52ce23587945a132eb9e3b.jpg" alt="" style="flex: none; width: 68px; height: 68px; border-radius: 14px; object-fit: cover">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: flex-start"><div style="font-size: 15px; font-weight: 800; line-height: 1.25">Pâtes à la viande</div><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #EEF0EE; color: #55625A; font-size: 12px; font-weight: 700; white-space: nowrap">Récupéré</span></div>
+<div style="font-size: 13px; color: #55625A">Restaurant Le Bon Goût</div><div style="font-size: 13px; font-weight: 600">28/12 · 1 200 F</div></div></div>
+</div>
+</sc-if>
+<div class="paper" style="background-color: #1E8A4C; color: #FFF8EC; border-radius: 18px; padding: 16px; display: flex; align-items: center; gap: 14px">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F6B21B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 10 11 5 20 5c0 9-5 15-14 14z"/><path d="M5 19l8-8"/></svg><div style="font: 900 28px/1 'Londrina Solid', 'Arial Black', sans-serif">4 repas sauvés</div></div>
+</div>
+<nav aria-label="Navigation" style="flex: none; height: 76px; box-sizing: border-box; padding: 8px 12px 14px; background: #FFFFFF; border-top: 1px solid rgba(31,42,36,.09); display: flex; justify-content: space-around; align-items: center">
+<a href="Paniers.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55625A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/></svg><span style="font-size: 12px; font-weight: 500; color: #55625A">Paniers</span></a>
+<a href="Commandes.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px; background: #E6F3EB" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#166B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span style="font-size: 12px; font-weight: 700; color: #166B3A">Commandes</span></a>
+<a href="Profil.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55625A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span style="font-size: 12px; font-weight: 500; color: #55625A">Profil</span></a>
+</nav>
+<sc-if value="{{rating}}" hint-placeholder-val="{{false}}">
+<div style="position: absolute; inset: 0; z-index: 5; background: rgba(31,42,36,.45); display: flex; flex-direction: column; justify-content: flex-end">
+<div role="dialog" aria-modal="true" aria-labelledby="rate-title" style="background: #FFF8EC; border-radius: 28px 28px 0 0; padding: 22px 20px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<h2 id="rate-title" style="margin: 0; font-size: 20px; font-weight: 800">Noter ce panier</h2>
+<p style="margin: 0; font-size: 13px; color: #55625A">Fruits et légumes · Supérette Zogbadjè</p>
+<div role="radiogroup" aria-label="Votre note sur 5" style="display: flex; gap: 2px">
+<sc-for list="{{stars}}" as="s" hint-placeholder-count="5"><button type="button" role="radio" aria-checked="{{s.checked}}" aria-label="{{s.aria}}" onClick="{{s.pick}}" style="width: 52px; height: 52px; border: 0; background: none; display: flex; align-items: center; justify-content: center"><svg width="36" height="36" viewBox="0 0 24 24" fill="{{s.fill}}" stroke="#A95A0C" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></button></sc-for>
+</div>
+<div style="align-self: stretch; display: flex; gap: 10px; margin-top: 4px">
+<button type="button" onClick="{{closeRating}}" style="flex: 1; height: 50px; border-radius: 999px; border: 1.5px solid #166B3A; background: transparent; color: #166B3A; font-size: 15px; font-weight: 700">Annuler</button>
+<button type="button" onClick="{{sendRating}}" disabled="{{cantRate}}" style="flex: 1; height: 50px; border-radius: 999px; border: 0; background: {{rateBg}}; color: #FFFFFF; font-size: 15px; font-weight: 700">Envoyer</button>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{toast}}" hint-placeholder-val="{{false}}">
+<div role="status" style="position: absolute; left: 16px; right: 16px; bottom: 92px; z-index: 6; padding: 14px 16px; border-radius: 14px; background: #1F2A24; color: #FFF8EC; font-size: 14px; font-weight: 600">Merci pour votre avis !</div>
+</sc-if>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":390,"height":844}}' data-presets="{&quot;noter&quot;: {&quot;tab&quot;: &quot;history&quot;, &quot;rating&quot;: true, &quot;stars&quot;: 4}}">
+window.DCComponent = (function () {
+class Component extends DCLogic {
+ constructor(props) { super(props); this.state = { tab: 'current', rating: false, stars: 0, rated: false, toast: false }; }
+ componentWillUnmount() { clearTimeout(this.timer); }
+ renderVals() {
+  const s = this.state;
+  const t = s.tab;
+  const mk = (id, label) => ({ label, sel: t === id ? 'true' : 'false', pick: () => this.setState({ tab: id }), bg: t === id ? '#166B3A' : 'transparent', fg: t === id ? '#FFFFFF' : '#55625A' });
+  return {
+   tabs: [mk('current', 'En cours'), mk('history', 'Historique')],
+   current: t === 'current',
+   history: t === 'history',
+   canRate: !s.rated,
+   rating: s.rating,
+   openRating: () => this.setState({ rating: true, stars: 0 }),
+   closeRating: () => this.setState({ rating: false }),
+   stars: [1, 2, 3, 4, 5].map((i) => ({
+    aria: i + ' sur 5',
+    checked: i === s.stars ? 'true' : 'false',
+    fill: i <= s.stars ? '#D8841F' : 'none',
+    pick: () => this.setState({ stars: i }),
+   })),
+   cantRate: s.stars === 0,
+   rateBg: s.stars === 0 ? '#8FB59E' : '#166B3A',
+   sendRating: () => {
+    clearTimeout(this.timer);
+    this.setState({ rating: false, rated: true, toast: true });
+    this.timer = setTimeout(() => this.setState({ toast: false }), 2400);
+   },
+   toast: s.toast,
+  };
+ }
+}
+return Component;
+})();
+</script>
+</body>
+</html>

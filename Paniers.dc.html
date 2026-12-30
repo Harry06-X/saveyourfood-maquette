@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-8bL4eXCCIaZbLMa3uFTOixsHgnDdCutn7xZB6tKfGag='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Paniers près de vous · SaveYourFood</title>
+<script src="dc-mini.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E2D3}
+.paper{background-image:url(assets/662003542559ca2f9dd5e5e6079a3630.jpg);background-size:cover;background-position:center;background-blend-mode:overlay}
+a{color:#166B3A}a:hover{color:#1F2A24}
+button,input,textarea{font-family:inherit}
+.scroll::-webkit-scrollbar{display:none}
+.scroll>*{flex-shrink:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; font-family: Poppins, 'Segoe UI', system-ui, sans-serif; color: #1F2A24; background: #FFF8EC; display: flex; flex-direction: column">
+<header style="flex: none; padding: 18px 20px 6px; display: flex; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 10px"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#1E8A4C"/><path d="M24 9c4.5 2.4 6.6 6 6.3 10.6-3.7-.6-6.3-2.9-6.3-7.1 0 4.2-2.6 6.5-6.3 7.1C17.4 15 19.5 11.4 24 9z" fill="#FFF8EC"/><path d="M11 21h26l-3.2 15.2A3 3 0 0 1 30.9 39H17.1a3 3 0 0 1-2.9-2.8L11 21z" fill="#F6B21B"/><path d="M15.5 26h17M16.5 31h15" stroke="#1F2A24" stroke-width="2" stroke-linecap="round" opacity=".55"/><circle cx="34" cy="16" r="3.2" fill="#D7392B"/></svg><div><div style="font-size: 13px; color: #55625A">Bonsoir</div>
+<span style="display: inline-flex; align-items: center; gap: 4px; font-size: 15px; font-weight: 700; color: #1F2A24"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#166B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Abomey-Calavi</span></div></div>
+</header>
+<div class="scroll" style="flex: 1; overflow-y: auto; padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15">Paniers près de vous</h1>
+<div class="scroll" style="display: flex; gap: 8px; overflow-x: auto; margin: 0 -20px; padding: 0 20px">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="6"><button type="button" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="flex: none; height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px solid {{c.border}}; background: {{c.bg}}; color: {{c.fg}}; font-size: 14px; font-weight: 600">{{c.label}}</button></sc-for>
+</div>
+<div class="paper" style="background-color: #1E8A4C; color: #FFF8EC; border-radius: 18px; padding: 14px 16px; display: flex; align-items: center; gap: 12px">
+<div style="font: 900 40px/1 'Londrina Solid', 'Arial Black', sans-serif">12</div>
+<div style="font-size: 15px; font-weight: 700; line-height: 1.35">paniers à sauver<br><span style="font-weight: 500">à moins de 5 km</span></div></div>
+<sc-if value="{{showRestaurant}}" hint-placeholder-val="{{true}}">
+<a href="Panier.dc.html" style="display: block; text-decoration: none; color: #1F2A24; background: #FFFFFF; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(31,42,36,.04), 0 14px 34px -18px rgba(31,42,36,.22)">
+<div style="position: relative; height: 128px"><img src="assets/89308095b37b7865aa62c631ddd5e7dd.jpg" alt="Attiéké et poisson frit" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; top: 10px; left: 10px"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #F6B21B; color: #1F2A24; font-size: 12px; font-weight: 700; white-space: nowrap">−60 %</span></span>
+<span style="position: absolute; top: 10px; right: 10px"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #FFFFFF; color: #1F2A24; font-size: 12px; font-weight: 700; white-space: nowrap">Plus que 4</span></span></div>
+<div style="padding: 12px 14px 14px; display: flex; gap: 10px; align-items: flex-end">
+<div style="flex: 1; min-width: 0"><div style="font-size: 13px; font-weight: 600; color: #55625A">Maquis Chez Tantie Rose · <span style="color: #A95A0C">★</span> 4,7</div>
+<div style="font-size: 17px; font-weight: 800; letter-spacing: -0.01em; margin-top: 2px">Plat du soir</div>
+<div style="display: flex; gap: 12px; margin-top: 6px; font-size: 13px; color: #55625A"><span style="display: inline-flex; align-items: center; gap: 4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>19h – 20h</span><span style="display: inline-flex; align-items: center; gap: 4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>650 m</span></div></div>
+<div style="text-align: right; flex: none"><div style="font-size: 13px; color: #55625A; text-decoration: line-through">2 000 F</div><div style="font-size: 20px; font-weight: 800; color: #166B3A">800 F</div></div>
+</div></a>
+</sc-if>
+<sc-if value="{{showBakery}}" hint-placeholder-val="{{true}}">
+<a href="Panier.dc.html" style="display: block; text-decoration: none; color: #1F2A24; background: #FFFFFF; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(31,42,36,.04), 0 14px 34px -18px rgba(31,42,36,.22)">
+<div style="position: relative; height: 128px"><img src="assets/9522cc50e4a12d6fc3d9c3c9270a12b1.jpg" alt="Beignets dorés" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; top: 10px; left: 10px"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #F6B21B; color: #1F2A24; font-size: 12px; font-weight: 700; white-space: nowrap">−62 %</span></span>
+<span style="position: absolute; top: 10px; right: 10px"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #FFFFFF; color: #1F2A24; font-size: 12px; font-weight: 700; white-space: nowrap">Plus que 2</span></span></div>
+<div style="padding: 12px 14px 14px; display: flex; gap: 10px; align-items: flex-end">
+<div style="flex: 1; min-width: 0"><div style="font-size: 13px; font-weight: 600; color: #55625A">Boulangerie La Mie Dorée · <span style="color: #A95A0C">★</span> 4,8</div>
+<div style="font-size: 17px; font-weight: 800; letter-spacing: -0.01em; margin-top: 2px">Panier viennoiseries</div>
+<div style="display: flex; gap: 12px; margin-top: 6px; font-size: 13px; color: #55625A"><span style="display: inline-flex; align-items: center; gap: 4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18h – 19h30</span><span style="display: inline-flex; align-items: center; gap: 4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>900 m</span></div></div>
+<div style="text-align: right; flex: none"><div style="font-size: 13px; color: #55625A; text-decoration: line-through">4 000 F</div><div style="font-size: 20px; font-weight: 800; color: #166B3A">1 500 F</div></div>
+</div></a>
+</sc-if>
+<sc-if value="{{showConvenience}}" hint-placeholder-val="{{true}}">
+<a href="Panier.dc.html" style="display: block; text-decoration: none; color: #1F2A24; background: #FFFFFF; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(31,42,36,.04), 0 14px 34px -18px rgba(31,42,36,.22)">
+<div style="position: relative; height: 128px"><img src="assets/5b0783a264a712c9f210fbc4304ba88d.jpg" alt="Panier de courses" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; top: 10px; left: 10px"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #F6B21B; color: #1F2A24; font-size: 12px; font-weight: 700; white-space: nowrap">−64 %</span></span>
+<span style="position: absolute; top: 10px; right: 10px"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #FFFFFF; color: #1F2A24; font-size: 12px; font-weight: 700; white-space: nowrap">6 paniers</span></span></div>
+<div style="padding: 12px 14px 14px; display: flex; gap: 10px; align-items: flex-end">
+<div style="flex: 1; min-width: 0"><div style="font-size: 13px; font-weight: 600; color: #55625A">Supérette Zogbadjè · <span style="color: #A95A0C">★</span> 4,5</div>
+<div style="font-size: 17px; font-weight: 800; letter-spacing: -0.01em; margin-top: 2px">Fruits et légumes</div>
+<div style="display: flex; gap: 12px; margin-top: 6px; font-size: 13px; color: #55625A"><span style="display: inline-flex; align-items: center; gap: 4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>19h – 21h</span><span style="display: inline-flex; align-items: center; gap: 4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>1,2 km</span></div></div>
+<div style="text-align: right; flex: none"><div style="font-size: 13px; color: #55625A; text-decoration: line-through">5 500 F</div><div style="font-size: 20px; font-weight: 800; color: #166B3A">2 000 F</div></div>
+</div></a>
+</sc-if>
+<sc-if value="{{empty}}" hint-placeholder-val="{{false}}">
+<p style="margin: 24px 0 0; text-align: center; font-size: 15px; color: #55625A">Aucun panier de ce type ce soir.</p>
+</sc-if>
+</div>
+<nav aria-label="Navigation" style="flex: none; height: 76px; box-sizing: border-box; padding: 8px 12px 14px; background: #FFFFFF; border-top: 1px solid rgba(31,42,36,.09); display: flex; justify-content: space-around; align-items: center">
+<a href="Paniers.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px; background: #E6F3EB" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#166B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/></svg><span style="font-size: 12px; font-weight: 700; color: #166B3A">Paniers</span></a>
+<a href="Commandes.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55625A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span style="font-size: 12px; font-weight: 500; color: #55625A">Commandes</span></a>
+<a href="Profil.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55625A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span style="font-size: 12px; font-weight: 500; color: #55625A">Profil</span></a>
+</nav>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":390,"height":844}}' data-presets="{}">
+window.DCComponent = (function () {
+class Component extends DCLogic {
+ constructor(props) { super(props); this.state = { cat: 'Tous' }; }
+ renderVals() {
+  const c = this.state.cat;
+  const cats = ['Tous', 'Maquis et restaurants', 'Boulangeries', 'Supermarchés', 'Supérettes', 'Autres'];
+  const all = c === 'Tous';
+  return {
+   chips: cats.map((label) => {
+    const on = label === c;
+    return { label, on: on ? 'true' : 'false', pick: () => this.setState({ cat: label }), bg: on ? '#166B3A' : '#FFFFFF', fg: on ? '#FFFFFF' : '#1F2A24', border: on ? '#166B3A' : 'rgba(31,42,36,.15)' };
+   }),
+   showRestaurant: all || c === 'Maquis et restaurants',
+   showBakery: all || c === 'Boulangeries',
+   showConvenience: all || c === 'Supérettes',
+   empty: c === 'Supermarchés' || c === 'Autres',
+  };
+ }
+}
+return Component;
+})();
+</script>
+</body>
+</html>

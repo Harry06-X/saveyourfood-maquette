@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-O2f0rmZ6sPgx8CLF7uFSBdZKmYy3hIfF0X2yUXR96po='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Mon profil · SaveYourFood</title>
+<script src="dc-mini.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E2D3}
+.paper{background-image:url(assets/662003542559ca2f9dd5e5e6079a3630.jpg);background-size:cover;background-position:center;background-blend-mode:overlay}
+a{color:#166B3A}a:hover{color:#1F2A24}
+button,input,textarea{font-family:inherit}
+.scroll::-webkit-scrollbar{display:none}
+.scroll>*{flex-shrink:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; font-family: Poppins, 'Segoe UI', system-ui, sans-serif; color: #1F2A24; background: #FFF8EC; display: flex; flex-direction: column">
+<div class="scroll" style="flex: 1; overflow-y: auto; padding: 22px 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">Mon profil</h1>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 14px; display: flex; align-items: center; gap: 12px">
+<span style="flex: none; width: 36px; height: 36px; border-radius: 12px; background: #E6F3EB; color: #166B3A; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+<div style="flex: 1; min-width: 0"><div style="font-size: 12px; font-weight: 600; color: #55625A">Votre numéro de téléphone</div><div style="font-size: 15px; font-weight: 700">+229 01 90 00 00 00</div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="prenom" style="font-size: 14px; font-weight: 600; color: #55625A">Votre prénom</label>
+<input id="prenom" value="Aïcha" maxlength="60" autocomplete="given-name" style="height: 52px; box-sizing: border-box; padding: 0 16px; border-radius: 14px; background: #FFFFFF; border: 1.5px solid rgba(31,42,36,.15); font-size: 16px; color: #1F2A24; width: 100%">
+<span style="align-self: flex-end; font-size: 12px; color: #55625A">5/60</span>
+</div>
+<button type="button" onClick="{{save}}" style="height: 52px; margin-top: -8px; border: 0; border-radius: 999px; background: #166B3A; color: #FFFFFF; font-size: 16px; font-weight: 700">Enregistrer</button>
+<a href="Confidentialite.dc.html" style="text-decoration: none; color: #1F2A24; background: #FFFFFF; border-radius: 18px; padding: 14px; display: flex; align-items: center; gap: 12px">
+<span style="flex: none; width: 36px; height: 36px; border-radius: 12px; background: #E6F3EB; color: #166B3A; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg></span>
+<div style="flex: 1; min-width: 0"><div style="font-size: 12px; font-weight: 600; color: #55625A">Vos données et vos droits</div><div style="font-size: 15px; font-weight: 700">Confidentialité</div></div>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#55625A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a href="Main.dc.html" style="margin-top: 8px; height: 50px; border-radius: 999px; border: 1.5px solid #166B3A; color: #166B3A; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l5-5-5-5"/><path d="M15 12H4"/></svg>Se déconnecter</a>
+<button type="button" onClick="{{askDelete}}" style="margin-top: -8px; height: 48px; border: 0; background: none; color: #B02E22; font-size: 15px; font-weight: 700">Supprimer mon compte</button>
+<div style="display: flex; justify-content: center; margin-top: 8px"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#1E8A4C"/><path d="M24 9c4.5 2.4 6.6 6 6.3 10.6-3.7-.6-6.3-2.9-6.3-7.1 0 4.2-2.6 6.5-6.3 7.1C17.4 15 19.5 11.4 24 9z" fill="#FFF8EC"/><path d="M11 21h26l-3.2 15.2A3 3 0 0 1 30.9 39H17.1a3 3 0 0 1-2.9-2.8L11 21z" fill="#F6B21B"/><path d="M15.5 26h17M16.5 31h15" stroke="#1F2A24" stroke-width="2" stroke-linecap="round" opacity=".55"/><circle cx="34" cy="16" r="3.2" fill="#D7392B"/></svg></div>
+</div>
+<nav aria-label="Navigation" style="flex: none; height: 76px; box-sizing: border-box; padding: 8px 12px 14px; background: #FFFFFF; border-top: 1px solid rgba(31,42,36,.09); display: flex; justify-content: space-around; align-items: center">
+<a href="Paniers.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55625A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/></svg><span style="font-size: 12px; font-weight: 500; color: #55625A">Paniers</span></a>
+<a href="Commandes.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55625A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span style="font-size: 12px; font-weight: 500; color: #55625A">Commandes</span></a>
+<a href="Profil.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 64px; min-height: 48px; justify-content: center; text-decoration: none; border-radius: 14px; background: #E6F3EB" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#166B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span style="font-size: 12px; font-weight: 700; color: #166B3A">Profil</span></a>
+</nav>
+<sc-if value="{{confirm}}" hint-placeholder-val="{{false}}">
+<div style="position: absolute; inset: 0; z-index: 5; background: rgba(31,42,36,.45); display: flex; align-items: center; justify-content: center; padding: 24px">
+<div role="dialog" aria-modal="true" aria-labelledby="delete-title" style="width: 100%; box-sizing: border-box; background: #FFF8EC; border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 30px 60px -20px rgba(31,42,36,.5)">
+<h2 id="delete-title" style="margin: 0; font-size: 20px; font-weight: 800">Supprimer votre compte ?</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.55">Votre compte et les données qui y sont liées seront supprimés, sauf celles que la loi nous oblige à garder, comme les paiements. Cette action est définitive.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px">
+<button type="button" onClick="{{cancelDelete}}" style="height: 44px; padding: 0 14px; border: 0; background: none; color: #166B3A; font-size: 14px; font-weight: 700">Annuler</button>
+<a href="Main.dc.html" style="height: 44px; padding: 0 20px; border-radius: 999px; background: #B02E22; color: #FFFFFF; font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; text-decoration: none">Supprimer</a>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{toast}}" hint-placeholder-val="{{false}}">
+<div role="status" style="position: absolute; left: 16px; right: 16px; bottom: 92px; z-index: 6; padding: 14px 16px; border-radius: 14px; background: #1F2A24; color: #FFF8EC; font-size: 14px; font-weight: 600">Enregistré.</div>
+</sc-if>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":390,"height":844}}' data-presets="{}">
+window.DCComponent = (function () {
+class Component extends DCLogic {
+ constructor(props) { super(props); this.state = { confirm: false, toast: false }; }
+ componentWillUnmount() { clearTimeout(this.timer); }
+ renderVals() {
+  return {
+   confirm: this.state.confirm,
+   toast: this.state.toast,
+   askDelete: () => this.setState({ confirm: true }),
+   cancelDelete: () => this.setState({ confirm: false }),
+   save: () => {
+    clearTimeout(this.timer);
+    this.setState({ toast: true });
+    this.timer = setTimeout(() => this.setState({ toast: false }), 2200);
+   },
+  };
+ }
+}
+return Component;
+})();
+</script>
+</body>
+</html>

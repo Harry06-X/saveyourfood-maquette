@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-bW/i4tleEkFxMMDtMaPywbkI4fTjdhsgKk2UHul7KWY='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Paiement · SaveYourFood</title>
+<script src="dc-mini.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E2D3}
+.paper{background-image:url(assets/662003542559ca2f9dd5e5e6079a3630.jpg);background-size:cover;background-position:center;background-blend-mode:overlay}
+a{color:#166B3A}a:hover{color:#1F2A24}
+button,input,textarea{font-family:inherit}
+.scroll::-webkit-scrollbar{display:none}
+.scroll>*{flex-shrink:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; box-sizing: border-box; font-family: Poppins, 'Segoe UI', system-ui, sans-serif; color: #1F2A24; background: #FFF8EC; display: flex; flex-direction: column">
+<header style="flex: none; display: flex; align-items: center; gap: 12px; padding: 18px 20px 10px"><a href="Panier.dc.html" aria-label="Retour" style="width: 44px; height: 44px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 1px 2px rgba(31,42,36,.06), 0 8px 20px -12px rgba(31,42,36,.3); display: flex; align-items: center; justify-content: center; color: #1F2A24"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h1 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Paiement</h1></header>
+<div class="scroll" style="flex: 1; overflow-y: auto; padding: 8px 20px 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="background: #FFFFFF; border-radius: 18px; padding: 12px; display: flex; gap: 12px; align-items: center; box-shadow: 0 14px 34px -22px rgba(31,42,36,.3)">
+<img src="assets/89308095b37b7865aa62c631ddd5e7dd.jpg" alt="" style="width: 72px; height: 72px; border-radius: 14px; object-fit: cover">
+<div style="flex: 1"><div style="font-size: 16px; font-weight: 800">Plat du soir</div><div style="font-size: 13px; color: #55625A">Maquis Chez Tantie Rose</div><div style="font-size: 13px; color: #55625A">Retrait aujourd'hui, 19h – 20h</div></div></div>
+<div style="display: flex; align-items: center; justify-content: space-between">
+<span style="font-size: 15px; font-weight: 700">Quantité</span>
+<div style="display: flex; align-items: center; gap: 6px; background: #FFFFFF; border-radius: 999px; padding: 4px">
+<button type="button" aria-label="Retirer un panier" onClick="{{dec}}" disabled="{{atMin}}" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #E6F3EB; color: #166B3A; font-size: 22px; font-weight: 700; opacity: {{decOpacity}}">−</button>
+<span aria-live="polite" style="min-width: 32px; text-align: center; font-size: 18px; font-weight: 800">{{qty}}</span>
+<button type="button" aria-label="Ajouter un panier" onClick="{{inc}}" disabled="{{atMax}}" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #166B3A; color: #FFFFFF; font-size: 22px; font-weight: 700; opacity: {{incOpacity}}">+</button></div></div>
+<h2 style="margin: 4px 0 -4px; font-size: 17px; font-weight: 800">Payer avec Mobile Money</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid rgba(31,42,36,.12); font-size: 13px; font-weight: 600; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#166B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>MTN Mobile Money</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid rgba(31,42,36,.12); font-size: 13px; font-weight: 600; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#166B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Moov Money</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid rgba(31,42,36,.12); font-size: 13px; font-weight: 600; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#166B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Celtiis Cash</span>
+</div>
+<p style="margin: -4px 0 0; font-size: 13px; line-height: 1.5; color: #55625A">Vous choisirez votre opérateur et confirmerez sur la page sécurisée de FedaPay, puis vous reviendrez dans l'application. Le panier est mis de côté dès le paiement.</p>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #55625A">
+<div style="display: flex; justify-content: space-between"><span>Panier</span><span>{{total}}</span></div>
+<div style="display: flex; justify-content: space-between"><span>Frais de service</span><span>0 F</span></div>
+<div style="display: flex; justify-content: space-between; font-size: 17px; font-weight: 800; color: #1F2A24; padding-top: 6px; border-top: 1px solid rgba(31,42,36,.09)"><span>Total</span><span>{{total}}</span></div></div>
+</div>
+<div style="flex: none; padding: 14px 20px 22px; background: #FFFFFF; border-top: 1px solid rgba(31,42,36,.09)">
+<a href="Retrait.dc.html" style="height: 54px; border-radius: 999px; background: #166B3A; color: #FFFFFF; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center; text-decoration: none">{{payLabel}}</a></div>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"$preview":{"width":390,"height":844}}' data-presets="{}">
+window.DCComponent = (function () {
+class Component extends DCLogic {
+ constructor(props) { super(props); this.state = { qty: 1 }; }
+ renderVals() {
+  const q = this.state.qty;
+  const fcfa = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f') + '\u00a0F';
+  const total = fcfa(800 * q);
+  return {
+   qty: q,
+   total,
+   payLabel: 'Payer ' + total,
+   atMin: q <= 1,
+   atMax: q >= 4,
+   decOpacity: q <= 1 ? '0.45' : '1',
+   incOpacity: q >= 4 ? '0.45' : '1',
+   dec: () => this.setState({ qty: Math.max(1, this.state.qty - 1) }),
+   inc: () => this.setState({ qty: Math.min(4, this.state.qty + 1) }),
+  };
+ }
+}
+return Component;
+})();
+</script>
+</body>
+</html>

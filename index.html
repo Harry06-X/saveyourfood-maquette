@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaveYourFood · Maquette de l'appli</title>
+<meta property="og:type" content="website"><meta property="og:title" content="SaveYourFood · Maquette de l&#x27;appli"><meta property="og:description" content="Maquette cliquable de l&#x27;appli SaveYourFood, à jour avec le MVP. Données fictives."><meta property="og:url" content="https://harry06-x.github.io/saveyourfood-maquette/"><meta property="og:image" content="https://harry06-x.github.io/saveyourfood-maquette/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Maquette cliquable de l'appli SaveYourFood, à jour avec le MVP. Données fictives.">
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFF8EC;color:#1F2A24;font-family:Poppins,'Segoe UI',system-ui,sans-serif}
+a{color:#166B3A}
+.hero{background-color:#1E8A4C;background-image:url(assets/662003542559ca2f9dd5e5e6079a3630.jpg);background-size:cover;background-position:center;
+background-blend-mode:overlay;color:#FFF8EC;padding:34px 20px 42px;text-align:center}
+.brand{display:inline-flex;align-items:center;gap:10px;font:900 30px 'Londrina Solid','Arial Black',sans-serif}
+.hero h1{margin:18px 0 10px;font:900 50px/1 'Londrina Solid','Arial Black',sans-serif;letter-spacing:.01em}
+.hero p{margin:0 auto;max-width:560px;font-size:16px;line-height:1.55}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.btn{min-height:50px;padding:0 22px;border-radius:999px;display:inline-flex;align-items:center;font-weight:700;
+font-size:15px;text-decoration:none}
+.btn-main{background:#F6B21B;color:#1F2A24}
+.btn-alt{border:2px solid #FFF8EC;color:#FFF8EC}
+.btn:focus-visible,.card:focus-visible{outline:3px solid #F6B21B;outline-offset:3px}
+main{max-width:1120px;margin:0 auto;padding:8px 20px 32px}
+h2{margin:34px 0 4px;font-size:22px;font-weight:800}
+.lead{margin:0 0 18px;color:#55625A;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 16px}
+.card{display:block;text-decoration:none;color:#1F2A24;border-radius:18px}
+.card img{display:block;width:100%;height:auto;aspect-ratio:300/649;border-radius:18px;background:#E9E2D3;
+box-shadow:0 12px 30px -18px rgba(31,42,36,.45)}
+.card b{display:block;margin-top:10px;font-size:14px}
+.card span{display:block;margin-top:2px;font-size:12.5px;line-height:1.45;color:#55625A}
+footer{padding:18px 20px 40px;text-align:center;font-size:12.5px;line-height:1.5;color:#55625A}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="brand"><svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#166B3A"/><path d="M24 9c4.5 2.4 6.6 6 6.3 10.6-3.7-.6-6.3-2.9-6.3-7.1 0 4.2-2.6 6.5-6.3 7.1C17.4 15 19.5 11.4 24 9z" fill="#FFF8EC"/><path d="M11 21h26l-3.2 15.2A3 3 0 0 1 30.9 39H17.1a3 3 0 0 1-2.9-2.8L11 21z" fill="#F6B21B"/><path d="M15.5 26h17M16.5 31h15" stroke="#1F2A24" stroke-width="2" stroke-linecap="round" opacity=".55"/><circle cx="34" cy="16" r="3.2" fill="#D7392B"/></svg><span>SaveYourFood</span></div>
+<h1>Maquette de l'appli</h1>
+<p>À jour avec le MVP. Ouvrez un parcours et naviguez comme dans l'appli : chaque bouton mène à l'écran suivant.
+Toutes les données sont fictives.</p>
+<div class="cta"><a class="btn btn-main" href="Main.dc.html">Ouvrir le parcours client</a>
+<a class="btn btn-alt" href="Commercant.dc.html">Ouvrir l'espace commerçant</a></div>
+</header>
+<main>
+<h2>Parcours client</h2><p class="lead">Du choix d&#x27;un panier jusqu&#x27;au retrait chez le commerçant.</p><div class="grid"><a class="card" href="Main.dc.html"><img src="thumbs/01-connexion.jpg" alt="Écran Connexion" loading="lazy" width="300" height="649"><b>Connexion</b><span>Le client entre son numéro et coche la case de consentement (16 ans ou plus, politique de confidentialité).</span></a><a class="card" href="Paniers.dc.html"><img src="thumbs/02-paniers.jpg" alt="Écran Paniers près de vous" loading="lazy" width="300" height="649"><b>Paniers près de vous</b><span>Les paniers du soir autour de lui, filtrés par type de commerce, avec la réduction, le créneau et la distance.</span></a><a class="card" href="Panier.dc.html"><img src="thumbs/03-fiche-panier.jpg" alt="Écran Fiche panier" loading="lazy" width="300" height="649"><b>Fiche panier</b><span>Le panier surprise en détail : commerce vérifié, créneau de retrait, adresse, stock et valeur estimée.</span></a><a class="card" href="Paiement.dc.html"><img src="thumbs/04-paiement.jpg" alt="Écran Paiement" loading="lazy" width="300" height="649"><b>Paiement</b><span>Il choisit la quantité puis paie par Mobile Money (MTN, Moov, Celtiis) sur la page sécurisée de FedaPay.</span></a><a class="card" href="Retrait.dc.html"><img src="thumbs/05-code-retrait.jpg" alt="Écran Code de retrait" loading="lazy" width="300" height="649"><b>Code de retrait</b><span>Une fois le paiement reçu, il obtient un code à 6 chiffres à montrer au commerçant.</span></a><a class="card" href="Retrait.dc.html#itineraire"><img src="thumbs/06-itineraire.jpg" alt="Écran Ouvrir l&#x27;itinéraire ?" loading="lazy" width="300" height="649"><b>Ouvrir l&#x27;itinéraire ?</b><span>Avant d&#x27;ouvrir Google Maps, l&#x27;appli demande son accord : seule l&#x27;adresse du commerce est transmise.</span></a><a class="card" href="Commandes.dc.html"><img src="thumbs/07-commandes.jpg" alt="Écran Mes commandes" loading="lazy" width="300" height="649"><b>Mes commandes</b><span>Ses commandes en cours et passées, et le nombre de repas qu&#x27;il a sauvés.</span></a><a class="card" href="Commandes.dc.html#noter"><img src="thumbs/08-noter.jpg" alt="Écran Noter un panier" loading="lazy" width="300" height="649"><b>Noter un panier</b><span>Après le retrait, il note le panier de 1 à 5 étoiles.</span></a><a class="card" href="Profil.dc.html"><img src="thumbs/09-profil.jpg" alt="Écran Mon profil" loading="lazy" width="300" height="649"><b>Mon profil</b><span>Son numéro, son prénom, ses données et ses droits, la déconnexion et la suppression du compte.</span></a><a class="card" href="Confidentialite.dc.html"><img src="thumbs/10-confidentialite.jpg" alt="Écran Confidentialité" loading="lazy" width="300" height="649"><b>Confidentialité</b><span>Ce que l&#x27;appli garde, ce qu&#x27;elle ne collecte jamais, qui voit quoi, et ses droits.</span></a></div><h2>Espace commerçant</h2><p class="lead">Publier les invendus du soir et valider les retraits.</p><div class="grid"><a class="card" href="Commercant.dc.html"><img src="thumbs/11-tableau-de-bord.jpg" alt="Écran Tableau de bord" loading="lazy" width="300" height="649"><b>Tableau de bord</b><span>Le commerçant suit ses ventes du soir, ses retraits à venir et ses paniers du jour.</span></a><a class="card" href="Publier.dc.html"><img src="thumbs/12-publier.jpg" alt="Écran Publier un panier" loading="lazy" width="300" height="649"><b>Publier un panier</b><span>Il publie un panier en quelques champs : titre, contenu, prix réduit, nombre de paniers et créneau.</span></a><a class="card" href="Retraits.dc.html"><img src="thumbs/13-retraits.jpg" alt="Écran Retraits à valider" loading="lazy" width="300" height="649"><b>Retraits à valider</b><span>Quand un client arrive, il choisit sa commande dans la liste.</span></a><a class="card" href="Valider.dc.html"><img src="thumbs/14-valider.jpg" alt="Écran Valider un retrait" loading="lazy" width="300" height="649"><b>Valider un retrait</b><span>Il tape le code à 6 chiffres que le client lui montre.</span></a><a class="card" href="Valider.dc.html#valide"><img src="thumbs/15-retrait-valide.jpg" alt="Écran Retrait validé" loading="lazy" width="300" height="649"><b>Retrait validé</b><span>Le code est bon : le retrait est enregistré.</span></a></div>
+</main>
+<footer>Projet EIP Epitech · SaveYourFood, contre le gaspillage alimentaire à Abomey-Calavi et Cotonou.<br>
+Maquette de démonstration : aucun compte, aucun paiement et aucune donnée réelle.</footer>
+</body>
+</html>
